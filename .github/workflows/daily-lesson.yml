@@ -36,7 +36,8 @@ jobs:
 
       - name: Validate lesson
         run: |
-          gcc -std=c17 -Wall -Wextra -Werror lessons/$(TZ=Asia/Tokyo date +%F)/example.c -o /tmp/daily-lesson\n          /tmp/daily-lesson
+          gcc -std=c17 -Wall -Wextra -Werror lessons/$(TZ=Asia/Tokyo date +%F)/example.c -o /tmp/daily-lesson
+          /tmp/daily-lesson
 
       - name: Commit and push lesson
         run: |
