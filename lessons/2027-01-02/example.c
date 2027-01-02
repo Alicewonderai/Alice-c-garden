@@ -5,6 +5,6 @@ int square(int value) {
 }
 
 int main(void) {
-    printf("%d\\n", square(6));
+    printf("%d\n", square(6));
     return 0;
 }
