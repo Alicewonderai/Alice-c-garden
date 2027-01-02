@@ -1,17 +1,9 @@
-# Writing reusable functions
+# C Garden — 2 January 2027
 
-**Date:** 2027-01-02
+Today's theme: safer input, modular code, and small reusable functions.
 
-Functions give a name to a task, accept inputs through parameters, and can return a result.
+- `safe_input.c`: read a bounded line and detect truncation.
+- `arrays.c`: pass an array and its length to a function.
+- `modular/`: separate a public header from its implementation.
 
-## Example
-
-Run the accompanying `example.c` file.
-
-## Practice challenge
-
-Write a function named cube that returns the cube of an integer.
-
-## Reflection
-
-Write down what you changed, what happened, and one question you still have.
+Practice: compile with `-Wall -Wextra -Wpedantic` and explain each warning before moving on.
