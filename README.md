@@ -1,10 +1,12 @@
 # 🌿 Alice's C Garden
 
+[![Daily lesson](https://github.com/Alicewonderai/Alice-c-garden/actions/workflows/daily-lesson.yml/badge.svg)](https://github.com/Alicewonderai/Alice-c-garden/actions/workflows/daily-lesson.yml)
+
 A practical C learning space for programming fundamentals, memory, arrays, functions, safe input, and small systems-oriented exercises.
 
 ## 🌷 Start here
 
-- [Latest lesson · 2 January 2027](lessons/2027-01-02/README.md)
+- [Example lesson · 2 January 2027](lessons/2027-01-02/README.md)
 - [Lesson archive](lessons/)
 - [Practice exercises](practice/)
 
